@@ -1,0 +1,2 @@
+# Real semantic search and cross-encoder reranking (large: pulls in PyTorch). Needed for ENVIRONMENT=production.
+sentence-transformers>=3.0
